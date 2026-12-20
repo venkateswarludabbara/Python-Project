@@ -4,6 +4,9 @@ import os
 import sys
 from dotenv import load_dotenv
 
+
+
+
 # os.path.dirname(__file__) # app
 # os.path.join(os.path.dirname(__file__), "..") # parent dir -> DocManager
 # base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
